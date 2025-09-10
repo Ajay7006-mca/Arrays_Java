@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-public class array2D {
+public class twoDarray {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
